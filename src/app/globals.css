@@ -1,0 +1,92 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  color-scheme: dark;
+  --bg: #14213d;
+  --bg-deep: #0e1a30;
+  --surface: #1f3158;
+  --border: #3a4f7a;
+  --accent: #fca311;
+  --accent-text: #14213d;
+  --accent-label: #fca311;
+  --text: #ffffff;
+  --text-secondary: #c9d3e6;
+  --text-muted: #8a9bb8;
+  --correct: #2e9e6a;
+  --wrong: #d64545;
+  --progress-empty: #2a3d66;
+  --rank-silver: #c0c7d1;
+  --rank-bronze: #cd7f32;
+}
+
+html.light {
+  color-scheme: light;
+  --bg: #f4f6fa;
+  --bg-deep: #e6ebf5;
+  --surface: #ffffff;
+  --border: #c9d3e6;
+  --accent-label: #b76e00;
+  --text: #14213d;
+  --text-secondary: #4a5878;
+  --text-muted: #6b7896;
+  --progress-empty: #d9e0ee;
+  --rank-silver: #c0c7d1;
+  --rank-bronze: #cd7f32;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html,
+body {
+  min-height: 100%;
+}
+
+body {
+  margin: 0;
+  background: var(--bg);
+  color: var(--text);
+  font-family: Arial, Helvetica, sans-serif;
+}
+
+button,
+a,
+input {
+  font: inherit;
+}
+
+button:focus-visible,
+a:focus-visible,
+input:focus-visible {
+  outline: 2px solid var(--accent);
+  outline-offset: 3px;
+}
+
+.page-enter {
+  animation: page-enter 200ms ease-out both;
+}
+
+@keyframes page-enter {
+  from {
+    opacity: 0;
+    transform: translateY(8px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    scroll-behavior: auto !important;
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+  }
+}

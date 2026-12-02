@@ -1,0 +1,20 @@
+{
+  "extends": "./tsconfig.json",
+  "compilerOptions": {
+    "module": "CommonJS",
+    "moduleResolution": "Node",
+    "noEmit": false,
+    "incremental": false,
+    "outDir": ".test-build",
+    "rootDir": ".",
+    "types": ["node"]
+  },
+  "include": [
+    "tests/**/*.test.ts",
+    "src/lib/game-reducer.ts",
+    "src/lib/shuffle.ts",
+    "src/lib/categories.ts",
+    "src/types/trivia.ts"
+  ],
+  "exclude": ["node_modules"]
+}
